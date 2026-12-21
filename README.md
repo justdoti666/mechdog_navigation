@@ -1,5 +1,7 @@
 # mechdog_navigation
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 机械狗导航系统 —— 基于 Astra Pro 深度相机 + HC-SR04 超声波传感器阵列的多传感器融合寻路方案。
 
 > **环境光强判定状态（2026-08）**：TSL2591 已取消购买（见 `docs/FIX_PLAN.md` F3 决策），环境判定默认走 `estimate_ambient_light()` 深度图代理；`sensor_ir` 驱动保留为可选增强（模拟模式可用，真机 I2C 分支待硬件）。
